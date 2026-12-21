@@ -27,14 +27,14 @@ anyone who likes to see the road ahead. About 15 to 30 minutes a day.
 
 ## Week 4: everyday life, and how words are built
 
-- Units 23 to 30: the city, manners, reactions, home, problems, opinions, work, describing things.
+- Units 23 to 31: the city, faith, manners, reactions, home, problems, opinions, work, describing things.
 - **Sounds › Word building:** *tulis*, *menulis*, *penulis*, *tulisan*: one root, four words.
 - **Sounds › Read:** read the phrases you already know by ear.
 - Keep the daily Words session even on busy days: a short review beats a skipped day.
 
 ## After the first month
 
-A2 (Units 31 to 36) teaches the past (*sudah*, *kemarin*), plans (*akan*, *nanti*), what is happening now
+A2 (Units 32 to 37) teaches the past (*sudah*, *kemarin*), plans (*akan*, *nanti*), what is happening now
 (*sedang*, *lagi*), comparing (*lebih besar dari*) and how to tell a story, all by ear. And learn a song:
 *Burung Kakatua*, which every child in Indonesia knows, or the chorus of *Rasa Sayange*.
 

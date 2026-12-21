@@ -28,6 +28,8 @@ window.ETYMOLOGY = {
   'keluarga': { en: 'a family', parts: [['kula', 'KOO-la', 'Sanskrit: a family'], ['varga', 'VAR-ga', 'Sanskrit: a group']] },
   'raja': { en: 'a king', parts: [['raja', 'RA-ja', 'Sanskrit: a king']] },
   'waktu': { en: 'time; when', parts: [['waqt', 'wakt', 'Arabic: time']] },
+  'gereja': { en: 'a church', parts: [['igreja', 'ee-GREH-zha', 'Portuguese: a church']], note: 'Brought by Portuguese sailors and priests five hundred years ago, with Minggu, from domingo, Sunday.' },
+  'alkitab': { en: 'the Bible', parts: [['al', 'al', 'Arabic: the'], ['kitab', 'kee-TAB', 'Arabic: a book']], note: 'The Bible has an Arabic name here, and kitab is an old or holy book of any faith.' },
   'jumat': { en: 'Friday', parts: [['jumu‘a', 'JOO-moo-a', 'Arabic: the gathering']], note: 'The day everyone gathers for prayers. Selasa, Rabu and Kamis are the Arabic third, fourth and fifth.' },
   'minggu': { en: 'Sunday; a week', parts: [['domingo', 'do-MEEN-go', 'Portuguese: Sunday']], note: 'From the Portuguese traders. With a small letter it is a whole week.' },
   'jendela': { en: 'a window', parts: [['janela', 'ja-NEH-la', 'Portuguese: a window']], note: 'Portuguese ships came for the spices and left words: meja, a table; sepatu, a shoe; gereja, a church.' },

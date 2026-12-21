@@ -20,7 +20,7 @@
     alérgi amérika apoték bélok bénsinnya berbéda bésok boléh capék déwi déwinya diséwakan menyéwa séwa dompét énak és
     goréng merdéka kemerdékaan halté hébat hotél hotélnya idé jelék jendéla jendélanya kagét kakék nénék karét kerén keréta kerétanya
     séhat keséhatan léwat macét mérah télépon téléponnya menélépon muséum muséumnya ojék oké pendék pénsiun réncana
-    saté sayangé sépak soré téh tétéh tikét tikétnya toilét toilétnya végétarian
+    saté sayangé sépak soré téh tétéh tikét tikétnya toilét toilétnya végétarian geréja kristén yésus
   `.split(/\s+/).filter(Boolean);
   const plain = s => s.replace(/é/g, 'e');
   const ACUTE = Object.fromEntries(CLEAR.map(w => [plain(w), w]));
@@ -119,7 +119,7 @@
   // has one recording and one meaning however it is written). tools/id.py reads this list too.
   const NAMES = ['ac-nya', 'budi', 'sari', 'dewi', 'agus', 'indonesia', 'jakarta', 'bali', 'jawa', 'yogyakarta', 'yogya', 'bandung', 'surabaya',
     'sumatra', 'lombok', 'ubud', 'borobudur', 'inggris', 'amerika', 'australia', 'kanada', 'belanda', 'jepang', 'spanyol',
-    'anda', 'pak', 'bu', 'mas', 'mbak', 'tuhan', 'allah', 'senin', 'selasa', 'rabu', 'kamis', 'jumat', 'sabtu', 'minggu',
+    'anda', 'pak', 'bu', 'mas', 'mbak', 'tuhan', 'allah', 'yesus', 'kristus', 'kristen', 'katolik', 'alkitab', 'natal', 'paskah', 'senin', 'selasa', 'rabu', 'kamis', 'jumat', 'sabtu', 'minggu',
     'januari', 'agustus', 'desember', 'lebaran', 'ramadan', 'malang', 'merdeka', 'raya'];
   const LET = 'A-Za-z';
   const WORD = new RegExp(`[${LET}]+(?:['’][${LET}]+)?(?:-[${LET}]+)*`, 'g');

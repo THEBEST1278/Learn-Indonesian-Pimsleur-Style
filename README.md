@@ -61,7 +61,7 @@ replace them phrase by phrase: record on [record.html](record.html), steps in
 
 ## Status
 
-- **A1, Units 1 to 30** and **A2, Units 31 to 36**: 596 phrases, 36 conversations, 144 new sentences for
+- **A1, Units 1 to 31** and **A2, Units 32 to 37**: 612 phrases, 37 conversations, 148 new sentences for
   listening, 4 songs, 27 sound cards, 12 word-building cards, 19 sound sets, 57 word stories and 16 word
   families.
 - Every phrase should be checked by a native speaker: [docs/REVIEW.md](docs/REVIEW.md) lists the ones

@@ -528,7 +528,28 @@ window.COURSE = {
       ],
     },
     {
-      key: 'manners', level: 'A1', title: 'Unit 24 · Polite and kind',
+      key: 'faith', level: 'A1', title: 'Unit 24 · Faith',
+      items: [
+        I('god', 'God', 'Tuhan.', '[Tuhan] works for every faith. Muslims and Christians both also say [Allah].'),
+        I('church-sunday', 'on Sunday I go to church', 'Hari Minggu saya ke gereja.', "[Gereja] is from the Portuguese for church, and [Minggu] too: the Lord's day.", [['I go to church', 'saya ke gereja.']]),
+        I('christian', "I'm a Christian", 'Saya orang Kristen.', '[Kristen] usually means Protestant. A Catholic says [Katolik].'),
+        I('your-religion', "what's your religion?", 'Agama kamu apa?', 'A normal question here, and not a rude one: [agama], religion, is even written on the identity card.'),
+        I('believe', 'I believe in God', 'Saya percaya kepada Tuhan.', '[Percaya] is believe, trust.', [['in God', 'kepada Tuhan.']]),
+        I('pray', 'I pray', 'Saya berdoa.', '[Doa] is a prayer. The five daily prayers of the Muslims are [salat].'),
+        I('pray-for-you', "I'll pray for you", 'Saya doakan, ya.', '[Doakan] is pray for someone.'),
+        I('bible', 'the Bible', 'Alkitab.', 'From Arabic: the book.'),
+        I('jesus', 'Jesus Christ', 'Yesus Kristus.'),
+        I('god-loves', 'God loves you', 'Tuhan mengasihi kamu.', '[Kasih] is love, the kind that gives. You know it from [terima kasih]: receive love.', [['loves you', 'mengasihi kamu.']]),
+        I('god-bless', 'God bless you', 'Tuhan memberkati.', '[Berkat] is a blessing.'),
+        I('praise-the-lord', 'praise the Lord', 'Puji Tuhan.', 'Among Christians it is the everyday thank God. Muslims say [Alhamdulillah].'),
+        I('merry-christmas', 'happy Christmas!', 'Selamat Natal!'),
+        I('easter', 'happy Easter!', 'Selamat Paskah!'),
+        I('peace', 'peace', 'Damai.'),
+        I('amen', 'amen', 'Amin.'),
+      ],
+    },
+    {
+      key: 'manners', level: 'A1', title: 'Unit 25 · Polite and kind',
       items: [
         I('go-first', 'excuse me, I must be going', 'Permisi, saya duluan.', '[Duluan], ahead of the others: said by the first to leave.', [["I'll go first", 'saya duluan.']]),
         I('please-help', 'please help me', 'Tolong bantu saya.', '[Tolong] before a verb asks a favour.'),
@@ -549,7 +570,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'reactions', level: 'A1', title: 'Unit 25 · Reactions',
+      key: 'reactions', level: 'A1', title: 'Unit 26 · Reactions',
       items: [
         I('great', 'great! cool!', 'Keren!'),
         I('good-job', 'great! well done!', 'Hebat!'),
@@ -570,7 +591,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'home', level: 'A1', title: 'Unit 26 · At home',
+      key: 'home', level: 'A1', title: 'Unit 27 · At home',
       items: [
         I('come-in', 'please come in', 'Silakan masuk.'),
         I('nice-house', 'your house is nice', 'Rumahnya bagus.'),
@@ -592,7 +613,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'problems', level: 'A1', title: 'Unit 27 · Problems',
+      key: 'problems', level: 'A1', title: 'Unit 28 · Problems',
       items: [
         I('a-problem', "there's a problem", 'Ada masalah.'),
         I('lost-phone', 'my phone is lost', 'HP saya hilang.', 'HP, a mobile phone, is said with the letters: ha-pe. From hand phone.'),
@@ -614,7 +635,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'opinions', level: 'A1', title: 'Unit 28 · Opinions',
+      key: 'opinions', level: 'A1', title: 'Unit 29 · Opinions',
       items: [
         I('i-think', 'I think this is good', 'Menurut saya ini bagus.', '[Menurut] is according to: according to me.', [['this is good', 'ini bagus.']]),
         I('what-think', 'what do you think? (to a friend)', 'Menurut kamu bagaimana?'),
@@ -635,7 +656,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'work', level: 'A1', title: 'Unit 29 · Work',
+      key: 'work', level: 'A1', title: 'Unit 30 · Work',
       items: [
         I('work-company', 'I work at a company', 'Saya bekerja di perusahaan.', '[Bekerja] is to work, in full. [Kerja] is the everyday form.', [['at a company', 'di perusahaan.']]),
         I('going-work', "I'm going to work", 'Saya mau ke kantor.'),
@@ -656,7 +677,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'describing', level: 'A1', title: 'Unit 30 · Describing things',
+      key: 'describing', level: 'A1', title: 'Unit 31 · Describing things',
       items: [
         I('big', "it's big", 'Ini besar.'),
         I('small', "it's small", 'Ini kecil.'),
@@ -678,7 +699,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'past', level: 'A2', title: 'Unit 31 · What happened (the past)',
+      key: 'past', level: 'A2', title: 'Unit 32 · What happened (the past)',
       items: [
         I('no-tenses', "I've already eaten", 'Saya sudah makan.', 'Verbs never change. A time word does the work: [sudah], already; [kemarin], yesterday.', [['already eaten', 'sudah makan.']]),
         I('what-yesterday', 'what did you do yesterday? (to a friend)', 'Kemarin kamu ngapain?', '[Ngapain] is doing what, in everyday speech.', [['you did what?', 'kamu ngapain?']]),
@@ -700,7 +721,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'future', level: 'A2', title: 'Unit 32 · Plans',
+      key: 'future', level: 'A2', title: 'Unit 33 · Plans',
       items: [
         I('will-go', 'I will go to Bali', 'Saya akan pergi ke Bali.', '[Akan] is will. In everyday speech people say [mau], want to.', [['go to Bali', 'pergi ke Bali.']]),
         I('what-tomorrow', 'what are you doing tomorrow? (to a friend)', 'Besok kamu mau ngapain?'),
@@ -722,7 +743,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'doing-now', level: 'A2', title: 'Unit 33 · Doing it now',
+      key: 'doing-now', level: 'A2', title: 'Unit 34 · Doing it now',
       items: [
         I('reading', "I'm reading a book", 'Saya sedang membaca buku.', '[Sedang] is right now. The verb is [baca], read; [mem-] makes it the active form.', [['reading a book', 'membaca buku.']]),
         I('writing', "I'm writing a letter", 'Saya sedang menulis surat.', '[Tulis] is write: the t gives way to n, [menulis].', [['writing a letter', 'menulis surat.']]),
@@ -743,7 +764,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'comparing', level: 'A2', title: 'Unit 34 · Comparing',
+      key: 'comparing', level: 'A2', title: 'Unit 35 · Comparing',
       items: [
         I('bigger-than', 'Jakarta is bigger than Bandung', 'Jakarta lebih besar dari Bandung.', '[Lebih besar dari]: more big from. Every comparison is made this way.', [['bigger than Bandung', 'lebih besar dari Bandung.']]),
         I('cheaper', 'this one is cheaper', 'Yang ini lebih murah.'),
@@ -765,7 +786,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'connectors', level: 'A2', title: 'Unit 35 · And, but, because',
+      key: 'connectors', level: 'A2', title: 'Unit 36 · And, but, because',
       items: [
         I('and', 'rice and chicken', 'Nasi dan ayam.', '[Dan] is and.'),
         I('with', 'with my friend', 'Dengan teman saya.', 'In everyday speech, [sama teman].'),
@@ -786,7 +807,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'story', level: 'A2', title: 'Unit 36 · Telling a story',
+      key: 'story', level: 'A2', title: 'Unit 37 · Telling a story',
       items: [
         I('one-day', 'one day', 'Suatu hari.'),
         I('long-ago', 'long ago', 'Dahulu kala.', 'How the old tales begin.'),

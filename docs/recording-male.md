@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1233 recorded so far.
+For a man: these are the forms a man says. 0 of 1270 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -898,7 +898,49 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7c92279c60` | Aduh! Tiketnya berapa? | A-dooh! tee-KEHT-nya buh-RA-pa? | conversation: Oh no! How much is the ticket? |  |
 | `2d17b9fa2e` | Mahal, tapi indah sekali. | MA-hal, TA-pee EEN-dah suh-KA-lee. | conversation: Expensive, but very beautiful. |  |
 
-## Unit 24 · Polite and kind
+## Unit 24 · Faith
+
+| File name | Indonesian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `99b7dafd1d` | Tuhan. | TOO-han. | God |  |
+| `a1030b6520` | Tuhan | TOO-han | example in the note for: God |  |
+| `316eb0ec4c` | Allah | al-LAH | example in the note for: God |  |
+| `655ee43694` | Hari Minggu saya ke gereja. | HA-ree MEENG-goo SA-ya kuh guh-REH-ja. | on Sunday I go to church |  |
+| `99c75c06c3` | saya ke gereja. | SA-ya kuh guh-REH-ja. | part of: on Sunday I go to church |  |
+| `ccd8a79cfd` | Gereja | guh-REH-ja | example in the note for: on Sunday I go to church |  |
+| `e51e8f6cc3` | Saya orang Kristen. | SA-ya O-rang KREES-tehn. | I'm a Christian |  |
+| `0adecf0e4c` | Kristen | KREES-tehn | example in the note for: I'm a Christian |  |
+| `1db5c98c1e` | Katolik | ka-TO-leek | example in the note for: I'm a Christian |  |
+| `9706f64e9e` | Agama kamu apa? | a-GA-ma KA-moo A-pa? | what's your religion? |  |
+| `008b9083ba` | agama | a-GA-ma | example in the note for: what's your religion? |  |
+| `994e21b562` | Saya percaya kepada Tuhan. | SA-ya puhr-CHA-ya kuh-PA-da TOO-han. | I believe in God |  |
+| `31693366cf` | kepada Tuhan. | kuh-PA-da TOO-han. | part of: I believe in God |  |
+| `91c354f541` | Percaya | puhr-CHA-ya | example in the note for: I believe in God |  |
+| `0fd5651587` | Saya berdoa. | SA-ya buhr-DO-a. | I pray |  |
+| `9b598a0c2d` | Doa | DO-a | example in the note for: I pray |  |
+| `68b83a698a` | salat | SA-lat | example in the note for: I pray |  |
+| `386b18147a` | Saya doakan, ya. | SA-ya do-A-kan, ya. | I'll pray for you |  |
+| `21d0c1c6f1` | Doakan | do-A-kan | example in the note for: I'll pray for you |  |
+| `f6d1d49334` | Alkitab. | al-KEE-tab. | the Bible |  |
+| `72bc3935fc` | Yesus Kristus. | YEH-soos KREES-toos. | Jesus Christ |  |
+| `d519f07dab` | Tuhan mengasihi kamu. | TOO-han muh-nga-SEE-hee KA-moo. | God loves you |  |
+| `80e908d873` | mengasihi kamu. | muh-nga-SEE-hee KA-moo. | part of: God loves you |  |
+| `67c3b71b96` | Kasih | KA-seeh | example in the note for: God loves you |  |
+| `fae275f121` | terima kasih | tuh-REE-ma KA-seeh | example in the note for: God loves you |  |
+| `4cacf49fbb` | Tuhan memberkati. | TOO-han muhm-buhr-KA-tee. | God bless you |  |
+| `c89c4d4a0d` | Berkat | buhr-KAT | example in the note for: God bless you |  |
+| `6632a483f6` | Puji Tuhan. | POO-jee TOO-han. | praise the Lord |  |
+| `28654608b2` | Alhamdulillah | al-ham-doo-LEEL-lah | example in the note for: praise the Lord |  |
+| `bd4318734a` | Selamat Natal! | suh-LA-mat NA-tal! | happy Christmas! |  |
+| `652a2e9bad` | Selamat Paskah! | suh-LA-mat PAS-kah! | happy Easter! |  |
+| `a4f59914a3` | Damai. | DA-mai. | peace |  |
+| `9e7cad6f2d` | Amin. | A-meen. | amen |  |
+| `288ea1b823` | Selamat pagi! Kamu mau ke mana? | suh-LA-mat PA-gee! KA-moo MA-oo kuh MA-na? | conversation: Good morning! Where are you going? |  |
+| `fd55020ebb` | Ke gereja. Hari Minggu saya ke gereja. | kuh guh-REH-ja. HA-ree MEENG-goo SA-ya kuh guh-REH-ja. | conversation: To church. On Sunday I go to church. |  |
+| `d3120cb09e` | Oh, ya. Ibu saya sakit. | oh, ya. EE-boo SA-ya SA-keet. | conversation: Oh, I see. My mother is ill. |  |
+| `a3a07cc946` | Terima kasih. Tuhan memberkati! | tuh-REE-ma KA-seeh. TOO-han muhm-buhr-KA-tee! | conversation: Thank you. God bless you! |  |
+
+## Unit 25 · Polite and kind
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -938,7 +980,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `76eac13a18` | Sudah, terima kasih. | SOO-dah, tuh-REE-ma KA-seeh. | conversation: I have, thank you. |  |
 | `308c798bfd` | Ayo makan lagi! | A-yo MA-kan LA-gee! | conversation: Come on, eat again! |  |
 
-## Unit 25 · Reactions
+## Unit 26 · Reactions
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -971,7 +1013,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `bf876e9148` | Cuma bercanda. Tahun depan. | CHOO-ma buhr-CHAN-da. TA-hoon duh-PAN. | conversation: I'm only joking. Next year. |  |
 | `7be0e00d3b` | Aduh! Lucu sekali. | A-dooh! LOO-choo suh-KA-lee. | conversation: Oh! That's so funny. |  |
 
-## Unit 26 · At home
+## Unit 27 · At home
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1013,7 +1055,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d24168da3b` | Tetangganya baik? | tuh-tang-GA-nya BA-eek? | conversation: Are the neighbours kind? |  |
 | `e92f57111b` | Baik sekali. | BA-eek suh-KA-lee. | conversation: Very kind. |  |
 
-## Unit 27 · Problems
+## Unit 28 · Problems
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1048,7 +1090,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c4b449ad7d` | Ayo ke kantor polisi. HP kamu ada? | A-yo kuh KAN-tor po-LEE-see. ha-PEH KA-moo A-da? | conversation: Let's go to the police station. Do you have your phone? |  |
 | `c23edf272f` | Jangan khawatir. Saya bantu. | JA-ngan kha-WA-teer. SA-ya BAN-too. | conversation: Don't worry. I'll help. |  |
 
-## Unit 28 · Opinions
+## Unit 29 · Opinions
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1078,7 +1120,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3533a6e628` | Menurut saya juga bagus. | muh-NOO-root SA-ya JOO-ga BA-goos. | conversation: I think it's good too. |  |
 | `85060a2d26` | Kamu mau teh atau kopi? | KA-moo MA-oo teh A-tow KO-pee? | conversation: Do you want tea or coffee? |  |
 
-## Unit 29 · Work
+## Unit 30 · Work
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1114,7 +1156,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7572327eca` | Hebat! Pasti sibuk, ya? | HEH-bat! PAS-tee SEE-book, ya? | conversation: Great! You must be busy. |  |
 | `2b32cbc600` | Ya, tapi besok saya libur! | ya, TA-pee BEH-sok SA-ya LEE-boor! | conversation: Yes, but I'm off tomorrow! |  |
 
-## Unit 30 · Describing things
+## Unit 31 · Describing things
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1147,7 +1189,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `35d74f1542` | Masih muda? | MA-seeh MOO-da? | conversation: Is she young? |  |
 | `81e755b7a9` | Masih. Umurnya dua puluh lima tahun. | MA-seeh. oo-MOOR-nya DOO-a POO-looh LEE-ma TA-hoon. | conversation: She is. She's twenty-five. |  |
 
-## Unit 31 · What happened (the past)
+## Unit 32 · What happened (the past)
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1188,7 +1230,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f1d9c2ca54` | Seru? | suh-ROO? | conversation: Was it fun? |  |
 | `a837b2b43d` | Seru! Tapi sekarang saya mengantuk. | suh-ROO! TA-pee suh-KA-rang SA-ya muh-NGAN-took. | conversation: It was! But now I'm sleepy. |  |
 
-## Unit 32 · Plans
+## Unit 33 · Plans
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1226,7 +1268,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `9b19e12127` | Jangan terlambat, ya! | JA-ngan tuhr-LAM-bat, ya! | conversation: Don't be late, okay? |  |
 | `49e3e4ee3e` | Saya tidak akan terlambat. Saya janji! | SA-ya TEE-dak A-kan tuhr-LAM-bat. SA-ya JAN-jee! | conversation: I won't be late. I promise! |  |
 
-## Unit 33 · Doing it now
+## Unit 34 · Doing it now
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1267,7 +1309,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3a3891ee3b` | Bapak masih tidur! | BA-pak MA-seeh TEE-door! | conversation: Dad is still asleep! |  |
 | `01016e5a5e` | Oke. Saya di jalan. | O-keh. SA-ya dee JA-lan. | conversation: Okay. I'm on my way. |  |
 
-## Unit 34 · Comparing
+## Unit 35 · Comparing
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1300,7 +1342,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c129c3c5f2` | Yang kecil. Lima puluh ribu. | yang kuh-CHEEL. LEE-ma POO-looh REE-boo. | conversation: The small one. Fifty thousand. |  |
 | `e4d85e8b24` | Oke, saya ambil yang kecil. | O-keh, SA-ya AM-beel yang kuh-CHEEL. | conversation: Okay, I'll take the small one. |  |
 
-## Unit 35 · And, but, because
+## Unit 36 · And, but, because
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1341,7 +1383,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `889f7e343e` | Oke. Kalau sudah sembuh, kita makan bersama! | O-keh. KA-low SOO-dah suhm-BOOH, KEE-ta MA-kan buhr-SA-ma! | conversation: Okay. When you're better, we'll eat together! |  |
 | `3fb7235477` | Oke, terima kasih! | O-keh, tuh-REE-ma KA-seeh! | conversation: Okay, thank you! |  |
 
-## Unit 36 · Telling a story
+## Unit 37 · Telling a story
 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
