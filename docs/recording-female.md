@@ -28,9 +28,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2594b2a7dc` | Makasih! | ma-KA-seeh! | thanks (short and friendly) |  |
 | `cd1f655aa0` | Terima kasih | tuh-REE-ma KA-seeh | example in the note for: thanks (short and friendly) |  |
 | `45a58b2b8c` | Sama-sama. | SA-ma-SA-ma. | you're welcome |  |
-| `f813887ee4` | Nama saya Sari. | NA-ma SA-ya SA-ree. | my name is {Budi/Sari} |  |
-| `79d12c107a` | Nama | NA-ma | example in the note for: my name is {Budi/Sari} |  |
-| `b820db6e2a` | saya | SA-ya | example in the note for: my name is {Budi/Sari} |  |
+| `f813887ee4` | Nama saya Sari. | NA-ma SA-ya SA-ree. | my name is Sari |  |
+| `79d12c107a` | Nama | NA-ma | example in the note for: my name is Sari |  |
+| `b820db6e2a` | saya | SA-ya | example in the note for: my name is Sari |  |
 | `e9250de252` | Siapa nama Anda? | see-A-pa NA-ma AN-da? | what's your name? (politely) |  |
 | `ef7d730600` | nama Anda? | NA-ma AN-da? | part of: what's your name? (politely) |  |
 | `9c4fde6051` | Anda | AN-da | example in the note for: what's your name? (politely) |  |
@@ -52,7 +52,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b1412ffbe5` | Tinggal | TEENG-gal | example in the note for: goodbye (said by the one who leaves) |  |
 | `263b1d7f51` | Selamat jalan! | suh-LA-mat JA-lan! | goodbye (to the one who leaves) |  |
 | `5630d0fc21` | Jalan | JA-lan | example in the note for: goodbye (to the one who leaves) |  |
-| `712dfac118` | Selamat pagi! Nama saya Sari. | suh-LA-mat PA-gee! NA-ma SA-ya SA-ree. | conversation: Good morning! My name is {Budi/Sari}. |  |
+| `712dfac118` | Selamat pagi! Nama saya Sari. | suh-LA-mat PA-gee! NA-ma SA-ya SA-ree. | conversation: Good morning! My name is Sari. |  |
 | `010278733f` | Senang bertemu denganmu. Nama saya Dewi. Apa kabar? | suh-NANG buhr-tuh-MOO duh-NGAN-moo. NA-ma SA-ya DEH-wee. A-pa KA-bar? | conversation: Nice to meet you. My name is Dewi. How are you? |  |
 | `cb1dd51ef5` | Sama-sama. Sampai nanti! | SA-ma-SA-ma. SAM-pai NAN-tee! | conversation: You're welcome. See you later! |  |
 
@@ -534,7 +534,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1ff484aa37` | Banyak nyamuk. | BA-nyak NYA-mook. | there are a lot of mosquitoes |  |
 | `4a8bb76b9e` | Banyak | BA-nyak | example in the note for: there are a lot of mosquitoes |  |
 | `e2364ef47a` | Selamat sore! Ada yang bisa saya bantu? | suh-LA-mat SO-reh! A-da yang BEE-sa SA-ya BAN-too? | conversation: Good afternoon! Can I help you? |  |
-| `02f394c741` | Saya sudah pesan kamar. Nama saya Sari. | SA-ya SOO-dah puh-SAN KA-mar. NA-ma SA-ya SA-ree. | conversation: I have a booking. My name is {Budi/Sari}. |  |
+| `02f394c741` | Saya sudah pesan kamar. Nama saya Sari. | SA-ya SOO-dah puh-SAN KA-mar. NA-ma SA-ya SA-ree. | conversation: I have a booking. My name is Sari. |  |
 | `9a119a3c77` | Untuk dua malam. Sudah termasuk sarapan? | OON-took DOO-a MA-lam. SOO-dah tuhr-MA-sook sa-RA-pan? | conversation: For two nights. Is breakfast included? |  |
 | `9da45097e3` | Sudah. Ini kunci kamar. | SOO-dah. EE-nee KOON-chee KA-mar. | conversation: It is. Here's the room key. |  |
 | `e571955de9` | Ada di kamar. | A-da dee KA-mar. | conversation: It's in the room. |  |
@@ -831,7 +831,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Indonesian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `9051ac7793` | Ini siapa, ya? | EE-nee see-A-pa, ya? | who is this? (on the phone) |  |
-| `5e76bd68b7` | Ini Sari. | EE-nee SA-ree. | it's {Budi/Sari} |  |
+| `5e76bd68b7` | Ini Sari. | EE-nee SA-ree. | it's Sari |  |
 | `b1afa2f1c5` | Dewinya ada? | deh-WEE-nya A-da? | is Dewi there? |  |
 | `ca1a6720db` | Tunggu sebentar. | TOONG-goo suh-buhn-TAR. | please wait a moment |  |
 | `231065cbf6` | Tunggu | TOONG-goo | example in the note for: please wait a moment |  |
@@ -856,7 +856,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2fd3daacea` | Pulsa | POOL-sa | example in the note for: I'm out of phone credit |  |
 | `7c8bfae36f` | Ada wifi di sini? | A-da WAI-fai dee SEE-nee? | is there wifi here? |  |
 | `557c2a4c05` | Halo? Ini siapa, ya? | HA-lo? EE-nee see-A-pa, ya? | conversation: Hello? Who is this? |  |
-| `b30545d0e7` | Halo, ini Sari. Dewinya ada? | HA-lo, EE-nee SA-ree. deh-WEE-nya A-da? | conversation: Hello, it's {Budi/Sari}. Is Dewi there? |  |
+| `b30545d0e7` | Halo, ini Sari. Dewinya ada? | HA-lo, EE-nee SA-ree. deh-WEE-nya A-da? | conversation: Hello, it's Sari. Is Dewi there? |  |
 | `6d956b51c9` | Tunggu sebentar. Maaf, Dewi tidak ada. | TOONG-goo suh-buhn-TAR. MA-af, DEH-wee TEE-dak A-da. | conversation: Please wait a moment. Sorry, Dewi isn't here. |  |
 | `e32b63b3e6` | Oke. Nanti saya telepon lagi. | O-keh. NAN-tee SA-ya teh-LEH-pon LA-gee. | conversation: Okay. I'll call again later. |  |
 | `204489db41` | Mau kirim pesan? | MA-oo KEE-reem puh-SAN? | conversation: Do you want to send a message? |  |
