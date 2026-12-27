@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1270 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1303 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1465,3 +1465,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `36ea1cb543` | namanya | na-MA-nya | name of -nya (letter) |  |
 | `1447d31a90` | Siapa namanya? | see-A-pa na-MA-nya? | example for -nya: What’s his name? |  |
 | `03927f7007` | ATM | a-teh-EM | name of ATM (letter) |  |
+
+## Short texts
+
+| File name | Indonesian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ced0f2a052` | buka | BOO-ka | Signs in town: Open |  |
+| `bfe49039e4` | hari ini tutup | HA-ree EE-nee TOO-toop | Signs in town: Closed today |  |
+| `124a3f4815` | pintu keluar | PEEN-too kuh-LOO-ar | Signs in town: Exit |  |
+| `ea092410a2` | toilet | to-EE-leht | Signs in town: Toilet |  |
+| `23353094c7` | apotek | a-PO-tehk | Signs in town: Pharmacy |  |
+| `aff764b5fe` | halo! nama saya Sari. | HA-lo! NA-ma SA-ya SA-ree. | Sari introduces herself: Hello! My name is Sari. |  |
+| `ffd44904fd` | saya tinggal di Jakarta. | SA-ya TEENG-gal dee ja-KAR-ta. | Sari introduces herself: I live in Jakarta. |  |
+| `2f150fe03c` | umur saya tiga puluh tahun, dan saya guru. | OO-moor SA-ya TEE-ga POO-looh TA-hoon, dan SA-ya GOO-roo. | Sari introduces herself: I'm thirty, and I'm a teacher. |  |
+| `41ff3c7d7a` | saya sudah menikah. anak saya dua. | SA-ya SOO-dah muh-NEE-kah. A-nak SA-ya DOO-a. | Sari introduces herself: I'm married and I have two children. |  |
+| `b5535fd703` | saya suka musik. | SA-ya SOO-ka MOO-seek. | Sari introduces herself: I like music. |  |
+| `3357c6d0b2` | tolong pergi ke pasar. | TO-long puhr-GEE kuh PA-sar. | A shopping list: Please go to the market. |  |
+| `605eacc558` | kita butuh roti, susu, dan telur. | KEE-ta BOO-tooh RO-tee, SOO-soo, dan tuh-LOOR. | A shopping list: We need bread, milk and eggs. |  |
+| `8457bc61a2` | dan tomat satu kilo. | dan TO-mat SA-too KEE-lo. | A shopping list: And a kilo of tomatoes. |  |
+| `99b067eeea` | jangan beli ikan: terlalu mahal. | JA-ngan buh-LEE EE-kan: tuhr-LA-loo MA-hal. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `3a536aea95` | terima kasih! sampai nanti malam. | tuh-REE-ma KA-seeh! SAM-pai NAN-tee MA-lam. | A shopping list: Thank you! See you this evening. |  |
+| `144a12341a` | halo! sekarang saya di Bandung. | HA-lo! suh-KA-rang SA-ya dee BAN-doong. | A message from Bandung: Hi! I'm in Bandung now. |  |
+| `b189c06ea0` | ini pertama kali saya ke sini, dan indah sekali. | EE-nee puhr-TA-ma KA-lee SA-ya kuh SEE-nee, dan EEN-dah suh-KA-lee. | A message from Bandung: This is my first time here, and it's very beautiful. |  |
+| `05c2391fc1` | kemarin saya pergi ke museum. | kuh-MA-reen SA-ya puhr-GEE kuh moo-SEH-oom. | A message from Bandung: Yesterday I went to the museum. |  |
+| `875f11278b` | makanannya enak sekali, dan murah. | ma-ka-NAN-nya EH-nak suh-KA-lee, dan MOO-rah. | A message from Bandung: The food is very good, and it's cheap. |  |
+| `1db2b4cc19` | besok hujan, jadi saya di hotel saja. | BEH-sok HOO-jan, JA-dee SA-ya dee HO-tehl SA-ja. | A message from Bandung: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `0446e4be6d` | aku kangen kamu! | A-koo KA-nguhn KA-moo! | A message from Bandung: I miss you! |  |
+| `8c39c7499d` | halo, sayang! apa kabar hari ini? | HA-lo, SA-yang! A-pa KA-bar HA-ree EE-nee? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `b57cb3ac1d` | kata ibu, kamu demam. | KA-ta EE-boo, KA-moo duh-MAM. | A message from Grandma: Your mum says you have a fever. |  |
+| `b0c877f2e8` | minum teh dan banyak tidur. | MEE-noom teh dan BA-nyak TEE-door. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `d348ee22a2` | besok jangan pergi ke kantor. | BEH-sok JA-ngan puhr-GEE kuh KAN-tor. | A message from Grandma: Don't go to work tomorrow. |  |
+| `88a2d7cec7` | saya doakan kamu. | SA-ya do-A-kan KA-moo. | A message from Grandma: I'm praying for you. |  |
+| `9f916bf3f4` | cepat sembuh, ya! Tuhan memberkati! | chuh-PAT suhm-BOOH, ya! TOO-han muhm-buhr-KA-tee! | A message from Grandma: Get well soon. God bless you! |  |
+| `14430155e3` | suatu hari, Dewi pergi ke pasar. | soo-A-too HA-ree, DEH-wee puhr-GEE kuh PA-sar. | The lost wallet: One day Dewi went to the market. |  |
+| `4b5908f0af` | tiba-tiba dia bilang: "dompet saya di mana?" | TEE-ba-TEE-ba DEE-a BEE-lang: "DOM-peht SA-ya dee MA-na?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `8188e29e6f` | dia khawatir sekali. | DEE-a kha-WA-teer suh-KA-lee. | The lost wallet: She was very worried. |  |
+| `b8051f7a44` | seorang laki-laki bilang: "ini dompet Anda?" | suh-O-rang LA-kee-LA-kee BEE-lang: "EE-nee DOM-peht AN-da?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `5c21e1b0f7` | "ya! terima kasih!" kata Dewi. | "ya! tuh-REE-ma KA-seeh!" KA-ta DEH-wee. | The lost wallet: “Yes! Thank you!” said Dewi. |  |
+| `b1ccf94cea` | akhirnya dia senang. "terima kasih, Tuhan!" | a-KHEER-nya DEE-a suh-NANG. "tuh-REE-ma KA-seeh, TOO-han!" | The lost wallet: In the end she was happy. “Thank God!” |  |

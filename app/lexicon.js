@@ -722,3 +722,15 @@ return {
   "oh": L("oh", ["oh"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "toilet": { en: "a toilet", match: ["toilet"] },
+  "kafe": { en: "a café", match: ["café"] },
+  "roti": { en: "bread", match: ["bread"] },
+  "telur": { en: "eggs", match: ["eggs"] },
+  "tomat": { en: "tomatoes", match: ["tomatoes"] },
+  "museum": { en: "a museum", match: ["museum"] },
+  "makanannya": { en: "the food", match: ["the food"] },
+  "bilang": { en: "say, said", match: ["said"] },
+});

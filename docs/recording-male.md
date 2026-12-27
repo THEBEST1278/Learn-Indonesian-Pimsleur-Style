@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1270 recorded so far.
+For a man: these are the forms a man says. 0 of 1286 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1465,3 +1465,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `36ea1cb543` | namanya | na-MA-nya | name of -nya (letter) |  |
 | `1447d31a90` | Siapa namanya? | see-A-pa na-MA-nya? | example for -nya: What’s his name? |  |
 | `03927f7007` | ATM | a-teh-EM | name of ATM (letter) |  |
+
+## Short texts
+
+| File name | Indonesian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ced0f2a052` | buka | BOO-ka | Signs in town: Open |  |
+| `bfe49039e4` | hari ini tutup | HA-ree EE-nee TOO-toop | Signs in town: Closed today |  |
+| `124a3f4815` | pintu keluar | PEEN-too kuh-LOO-ar | Signs in town: Exit |  |
+| `ea092410a2` | toilet | to-EE-leht | Signs in town: Toilet |  |
+| `23353094c7` | apotek | a-PO-tehk | Signs in town: Pharmacy |  |
+| `d25724495d` | halo! maaf, saya terlambat. | HA-lo! MA-af, SA-ya tuhr-LAM-bat. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `1bb3df28f8` | hujan deras. | HOO-jan duh-RAS. | A friend who's late: It's raining a lot. |  |
+| `2d1a7adc39` | saya di bus. | SA-ya dee boos. | A friend who's late: I'm on the bus. |  |
+| `e0dcdac9d7` | sepuluh menit lagi saya sampai di kafe. | suh-POO-looh muh-NEET LA-gee SA-ya SAM-pai dee KA-fuh. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `b4c234d8d7` | saya lapar sekali! sampai nanti! | SA-ya LA-par suh-KA-lee! SAM-pai NAN-tee! | A friend who's late: I'm very hungry! See you soon! |  |
+| `14430155e3` | suatu hari, Dewi pergi ke pasar. | soo-A-too HA-ree, DEH-wee puhr-GEE kuh PA-sar. | The lost wallet: One day Dewi went to the market. |  |
+| `4b5908f0af` | tiba-tiba dia bilang: "dompet saya di mana?" | TEE-ba-TEE-ba DEE-a BEE-lang: "DOM-peht SA-ya dee MA-na?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `8188e29e6f` | dia khawatir sekali. | DEE-a kha-WA-teer suh-KA-lee. | The lost wallet: She was very worried. |  |
+| `b8051f7a44` | seorang laki-laki bilang: "ini dompet Anda?" | suh-O-rang LA-kee-LA-kee BEE-lang: "EE-nee DOM-peht AN-da?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `5c21e1b0f7` | "ya! terima kasih!" kata Dewi. | "ya! tuh-REE-ma KA-seeh!" KA-ta DEH-wee. | The lost wallet: “Yes! Thank you!” said Dewi. |  |
+| `b1ccf94cea` | akhirnya dia senang. "terima kasih, Tuhan!" | a-KHEER-nya DEE-a suh-NANG. "tuh-REE-ma KA-seeh, TOO-han!" | The lost wallet: In the end she was happy. “Thank God!” |  |
